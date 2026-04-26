@@ -41,4 +41,10 @@ function listarPorAutor(autorBusca: string): string[] {
         .filter((t): t is string => t !== null);
 }
 
+function marcarComoLido(indice: number, nota: number): void {
+    if (indice >= 0 && indice < lido.length && nota >= 1 && nota <= 5) {
+        lido[indice] = true;
+        avaliacoes[indice] = nota;
+    }
+}
 exibirBliblioteca();
