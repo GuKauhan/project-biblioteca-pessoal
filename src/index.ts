@@ -127,7 +127,7 @@ console.log(livrosTolkien);
 // Exibi as Estatísticas Finais
 console.log("\n=== ESTATISTICAS ===");
 console.log(`Total de livros: ${totalLivros()}`);
-console.log(`Percentual lidos: ${percentualLidos()}%`);
+console.log(`Percentual lidos: ${percentualLidos().toFixed(2)}%`);
 console.log(`Média de avaliações: ${mediaAvaliacoes().toFixed(2)}`);
 console.log(`Total de páginas lidas: ${totalPaginasLidas()}`);
 
