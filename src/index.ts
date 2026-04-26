@@ -13,4 +13,25 @@ function exibirBliblioteca(): void {
     });
 }
 
+function adicionarLivro(titulo: string, autor: string, ano: number, pags: number): void {
+    if (ano > 0 && pags > 0) {
+        titulos.push(titulo);
+        autores.push(autor);
+        anos.push(ano);
+        paginas.push(pags);
+        lido.push(false);
+        avaliacoes.push(0);
+    }
+}
+
+function removerLivro(indice: number): void {
+    if (indice >= 0 && indice < titulos.length) {
+        titulos.splice(indice, 1);
+        autores.splice(indice, 1);
+        anos.splice(indice, 1);
+        paginas.splice(indice, 1);
+        lido.splice(indice, 1);
+        avaliacoes.splice(indice, 1);
+    }
+}
 exibirBliblioteca();
