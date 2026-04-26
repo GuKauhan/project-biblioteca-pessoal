@@ -34,4 +34,11 @@ function removerLivro(indice: number): void {
         avaliacoes.splice(indice, 1);
     }
 }
+
+function listarPorAutor(autorBusca: string): string[] {
+    return autores
+        .map((autor, i) => (autor.toLowerCase().includes(autorBusca.toLowerCase()) ? titulos[i] : null))
+        .filter((t): t is string => t !== null);
+}
+
 exibirBliblioteca();
