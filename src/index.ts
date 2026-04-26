@@ -47,4 +47,15 @@ function marcarComoLido(indice: number, nota: number): void {
         avaliacoes[indice] = nota;
     }
 }
+
+const percentualLidos = (): string => ((lido.filter(v => v).length / titulos.length) * 100).toFixed(2);
+
+const mediaAvaliacoes = (): number => {
+    const lidos = avaliacoes.filter((_, i) => lido[i]);
+    return lidos.reduce((acc, val) => acc + val, 0) / lidos.length;
+};
+
+function exibirPorDecada(): void {
+    // Lógica para agrupar anos por Math.floor(ano / 10) * 10
+}
 exibirBliblioteca();
